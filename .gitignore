@@ -1,0 +1,15 @@
+# Ignore sensitive files
+config.php
+
+# Ignore temp files
+*.tmp
+*.log
+*.cache
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
